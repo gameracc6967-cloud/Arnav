@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Arnav Gandhi, a passionate Computer Science student and aspiring developer.">
+    <title>Arnav Gandhi | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">Arnav<span class="highlight">.</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hello, world! I am</p>
+                <h1 class="reveal-text">Arnav Gandhi</h1>
+                <p class="subtitle fade-in">Passionate Computer Science Student & Aspiring Developer</p>
+                <div class="cta-buttons slide-up">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#about" class="btn secondary">More About Me</a>
+                </div>
+            </div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container animate-on-scroll">
+                <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>My name is Arnav Gandhi. I have recently completed my 10th grade and have taken admission in
+                            MIT WPU to pursue a Diploma and Degree in Computer Science.</p>
+                        <p>I am passionate about technology and excited to begin this new journey in the field of
+                            computer science. I enjoy coding and love learning new things related to computers and
+                            programming.</p>
+                        <p>Apart from academics I like playing badminton and chess. These improve my focus and develop
+                            strategic thinking skills. I look forward to learning new skills, gaining knowledge, and
+                            building a successful future in the field of computer science.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="icon">💻</div>
+                            <h3>Focus</h3>
+                            <p>Computer Science</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="icon">♟️</div>
+                            <h3>Hobbies</h3>
+                            <p>Chess & Badminton</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="icon">🚀</div>
+                            <h3>Goal</h3>
+                            <p>Successful Tech Career</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">My <span class="highlight">Projects</span></h2>
+                <div class="projects-grid">
+                    <div class="project-card animate-on-scroll">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800"
+                                alt="Coding Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Algorithm Visualizer</h3>
+                            <p>An interactive web application to visualize common sorting and searching algorithms.</p>
+                            <div class="tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card animate-on-scroll" style="transition-delay: 0.1s;">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&q=80&w=800"
+                                alt="Chess App">
+
+                        </div>
+                        <div class="project-info">
+                            <h3>Chess Game App</h3>
+                            <p>A sleek interface for playing chess, designed with focus and strategic gameplay in mind.
+                            </p>
+                            <div class="tags">
+                                <span>UI/UX</span>
+                                <span>Logic</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card animate-on-scroll" style="transition-delay: 0.2s;">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800"
+                                alt="Tech Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Badminton Score Tracker</h3>
+                            <p>A mobile-first application to track scores and statistics for badminton matches.</p>
+                            <div class="tags">
+                                <span>Mobile First</span>
+                                <span>Web App</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo-footer">Arnav<span class="highlight">.</span></div>
+            <p>&copy; 2026 Arnav Gandhi. All rights reserved.</p>
+            <p>Designed with passion & built with code.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: "0px 0px -50px 0px"
+            });
+
+            document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+
+</html>
